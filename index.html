@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ASCII Portrait</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="claude:search" content="A colour ASCII art portrait made of text characters on a black background, with a love message in large letters above it. A button turns any photo you choose into the same kind of portrait, without uploading it. Point at it, or touch and hold on a phone, to zoom in and move around.">
+<meta name="claude:search" content="A colour ASCII art portrait made of text characters on a black background, with a love message in large letters above it. Point at it, or touch and hold on a phone, to zoom in and move around.">
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #000; }
   html { -webkit-text-size-adjust: none; text-size-adjust: none; }
@@ -14,16 +14,11 @@
            user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
   #art { position: absolute; top: 0; left: 0; margin: 0; transform-origin: 0 0;
          font: bold 10px/12px Menlo, Consolas, monospace; color: #ddd; }
-  #hint, #status { margin: 0; color: #777; font: 12px system-ui, sans-serif; }
-  #status:empty { display: none; }
-  #below { display: flex; flex-direction: column; align-items: center; gap: 8px; }
-  #choose { font: 600 15px system-ui, sans-serif; color: #000; background: #ff7fa0; border: 0;
-            border-radius: 999px; padding: 10px 22px; cursor: pointer; }
-  #choose:disabled { opacity: 0.5; cursor: wait; }
+  #hint { margin: 0; color: #777; font: 12px system-ui, sans-serif; }
 </style>
 </head>
 <body>
-<div id="frame"><pre id="art"><span>
+<div id="frame"><pre id="art">
 
                                    <span style="color:#f8a0b8">-+++-            #@@@                                                                #@@@           *###                                        -###=               @@@*</span>
                                    <span style="color:#f8a0b8">=@@@+            #@@@                                                      -**#-     #@@@           +***                                         ***=               @@@*</span>
@@ -60,7 +55,7 @@
 
 
 
-</span><span id="picture">
+
 
 
                                                                                                   <span style="color:#585050">..</span><span style="color:#585058">..</span><span style="color:#585050">...</span><span style="color:#585858">:</span><span style="color:#606060">:</span><span style="color:#686868">::::</span><span style="color:#706868">-</span>
@@ -228,17 +223,11 @@
                                   <span style="color:#a09890">=</span><span style="color:#989888">=</span><span style="color:#a0a098">+</span><span style="color:#a0a090">++</span><span style="color:#a8a898">+</span><span style="color:#a0a098">++</span><span style="color:#a0a898">+</span><span style="color:#989898">=</span><span style="color:#a0a8a0">++++</span><span style="color:#a8a8a8">*</span><span style="color:#a0a0a0">+</span><span style="color:#a0a8a0">+</span><span style="color:#a8b0a8">*</span><span style="color:#a0a8a0">+</span><span style="color:#a0a0a0">+</span><span style="color:#a8a8a8">*</span><span style="color:#98a098">+=</span><span style="color:#a0a8a0">+++</span><span style="color:#a0a098">+</span><span style="color:#889088">=</span><span style="color:#707870">:</span><span style="color:#707070">:</span><span style="color:#788078">-</span><span style="color:#888888">=</span><span style="color:#707870">:</span><span style="color:#787878">-</span><span style="color:#606860">.</span><span style="color:#888880">=</span><span style="color:#909890">=</span><span style="color:#889090">===</span><span style="color:#909898">=</span><span style="color:#889090">=</span><span style="color:#989898">+</span><span style="color:#909898">=</span><span style="color:#98a0a0">+</span><span style="color:#909898">=</span><span style="color:#909090">=</span><span style="color:#889088">-</span><span style="color:#909090">=</span><span style="color:#888888">-</span><span style="color:#989898">=</span><span style="color:#909090">-</span><span style="color:#909890">===</span><span style="color:#a0a0a0">+</span><span style="color:#98a098">==</span><span style="color:#a8a8a8">+</span><span style="color:#a8a8a0">+</span><span style="color:#a8b0a8">+</span><span style="color:#a0a8a0">=</span><span style="color:#a8b0a8">+</span><span style="color:#989898">=</span><span style="color:#a0a098">=</span><span style="color:#a0a8a0">++==</span><span style="color:#a8a8a0">+</span><span style="color:#a0a8a0">==</span><span style="color:#a0a098">=</span><span style="color:#a8b0a8">+</span><span style="color:#a8a8a8">+</span><span style="color:#a8a8a0">+</span><span style="color:#a8b0a8">+</span><span style="color:#b0b8b0">*</span><span style="color:#b8c0b8">*</span><span style="color:#a8b0a8">+</span><span style="color:#b8b8b8">*</span><span style="color:#b8c0b8">#</span><span style="color:#b0b8b0">**</span><span style="color:#b8c0b8">*</span><span style="color:#c0c8b8">#</span><span style="color:#b8c0b8">*</span><span style="color:#c0c8c0">##</span><span style="color:#b8c0b8">****</span><span style="color:#c0c8c0">#</span><span style="color:#b0b8b0">**</span><span style="color:#a8b0b0">*+</span><span style="color:#98a0a0">=</span><span style="color:#a8b0a8">+</span><span style="color:#b8c0b8">#</span><span style="color:#98a0a0">==</span><span style="color:#a8a8a8">+</span><span style="color:#c0c0b8">*</span><span style="color:#b8c0b8">*</span><span style="color:#c8c8c0">#</span><span style="color:#d0d8c8">%</span><span style="color:#c8c8b8">#</span><span style="color:#b8c0b0">*</span><span style="color:#b8c0b8">*</span><span style="color:#c0c0b8">#</span><span style="color:#b0b8b0">**</span><span style="color:#a8b0a8">+</span><span style="color:#90a098">=</span><span style="color:#808890">:</span><span style="color:#c0c0b0">#</span><span style="color:#b0b0a8">+</span><span style="color:#889090">:</span><span style="color:#a8b0a8">+</span><span style="color:#b8c0b0">**</span><span style="color:#b0b0a8">+</span><span style="color:#c0c0b0">#</span>
                                   <span style="color:#989088">=</span><span style="color:#909088">====</span><span style="color:#909890">=</span><span style="color:#989890">=</span><span style="color:#98a098">=+</span><span style="color:#909090">=</span><span style="color:#989898">=</span><span style="color:#909890">==</span><span style="color:#889090">-</span><span style="color:#909090">=</span><span style="color:#909890">=</span><span style="color:#808888">-</span><span style="color:#889090">-</span><span style="color:#909090">=</span><span style="color:#909898">====</span><span style="color:#98a098">++</span><span style="color:#a0a0a0">+</span><span style="color:#909890">=</span><span style="color:#98a0a0">+</span><span style="color:#98a098">+</span><span style="color:#888888">-</span><span style="color:#707070">::</span><span style="color:#888880">=</span><span style="color:#909890">+</span><span style="color:#687068">:</span><span style="color:#787870">:</span><span style="color:#787878">:</span><span style="color:#889088">=</span><span style="color:#808888">-</span><span style="color:#889090">=</span><span style="color:#909898">=</span><span style="color:#989898">==</span><span style="color:#a0a0a0">++</span><span style="color:#a0a8a8">+</span><span style="color:#a8a8a8">+</span><span style="color:#a0a8a0">++</span><span style="color:#a8b0a8">**</span><span style="color:#b8b8b8">#</span><span style="color:#a8a8a8">+</span><span style="color:#b0b0a8">*</span><span style="color:#a0a8a0">+</span><span style="color:#b8b8b0">****</span><span style="color:#a8b0a0">+</span><span style="color:#b0b8a8">*</span><span style="color:#b8b8b0">*</span><span style="color:#b8c0b8">#</span><span style="color:#b0b8a8">*</span><span style="color:#b0b8b0">*</span><span style="color:#b0b8a8">*</span><span style="color:#b8b8b0">**</span><span style="color:#b8c0b8">##*</span><span style="color:#b8b8b0">*</span><span style="color:#b0b8b0">*</span><span style="color:#b8b8b0">**</span><span style="color:#a8b0a8">+</span><span style="color:#b0b0a8">+</span><span style="color:#b0b8a8">+</span><span style="color:#b8c0b8">*</span><span style="color:#b8c0b0">*</span><span style="color:#c0c8b8">#</span><span style="color:#b8c0b8">*</span><span style="color:#b8b8b0">**</span><span style="color:#b8c0b8">**</span><span style="color:#c0c8c0">##</span><span style="color:#c0c0b8">#</span><span style="color:#b0b8b0">*</span><span style="color:#b8c0b8">*</span><span style="color:#a8b0a8">+</span><span style="color:#b0b8b0">*</span><span style="color:#c0c8c0">#</span><span style="color:#b0b8b8">*</span><span style="color:#b0b8b0">*</span><span style="color:#a0a8a8">+</span><span style="color:#a8b0a8">+</span><span style="color:#a0a8a8">+</span><span style="color:#b0b8b8">*</span><span style="color:#b8c0b8">*</span><span style="color:#a8b8b0">*</span><span style="color:#b0b8b0">**</span><span style="color:#b0a8a0">+</span><span style="color:#d8d8c8">@</span><span style="color:#c8c8c0">#</span><span style="color:#c8d0c0">#</span><span style="color:#c8c8b8">#</span><span style="color:#c0c8b8">##</span><span style="color:#b8c0b0">**</span><span style="color:#b8c0b8">*</span><span style="color:#a8b0a8">+</span><span style="color:#a8b8b0">*</span><span style="color:#a0a8a8">+</span><span style="color:#909890">-</span><span style="color:#c8c8c0">%</span><span style="color:#a8b0a8">+</span><span style="color:#b8c0b8">#</span><span style="color:#b0b0a8">+</span><span style="color:#b8c0b0">*</span><span style="color:#b0b0a8">+</span><span style="color:#a0a898">=</span>
                                   <span style="color:#989890">=</span><span style="color:#a0a098">+</span><span style="color:#989890">==</span><span style="color:#889088">=</span><span style="color:#909090">==</span><span style="color:#889088">-</span><span style="color:#909898">=</span><span style="color:#909090">==</span><span style="color:#98a0a0">+</span><span style="color:#909898">=</span><span style="color:#98a0a0">+</span><span style="color:#a0a8a8">+</span><span style="color:#889090">=</span><span style="color:#909898">==</span><span style="color:#98a0a0">+</span><span style="color:#909890">=</span><span style="color:#98a0a0">+++</span><span style="color:#909898">=</span><span style="color:#98a0a0">+</span><span style="color:#a0a8a8">*</span><span style="color:#a0a8a0">+</span><span style="color:#a0a0a0">+</span><span style="color:#a0a8a0">++*</span><span style="color:#989890">+</span><span style="color:#808880">-</span><span style="color:#707070">:</span><span style="color:#808080">-</span><span style="color:#788078">---</span><span style="color:#808880">-</span><span style="color:#808080">-</span><span style="color:#889090">=</span><span style="color:#a0a8a8">+</span><span style="color:#a8b0b0">*</span><span style="color:#a8b0a8">*</span><span style="color:#b0b0b0">*</span><span style="color:#b0b8b0">**</span><span style="color:#b8b8b8">#</span><span style="color:#b0b0a8">*</span><span style="color:#b8b8b8">#</span><span style="color:#c0c0b8">#</span><span style="color:#b8c0b8">#</span><span style="color:#b0b8b0">**</span><span style="color:#b8c0b8">#</span><span style="color:#c0c0b8">#</span><span style="color:#b8c0b8">#</span><span style="color:#b8c0b0">*</span><span style="color:#b8b8b0">**</span><span style="color:#b8c0b0">*</span><span style="color:#b8c0b8">*</span><span style="color:#b8c0b0">*</span><span style="color:#c0c0b8">###</span><span style="color:#b8c0b0">*</span><span style="color:#c0c0b8">###</span><span style="color:#c0c8b8">#</span><span style="color:#b8c0b0">**</span><span style="color:#b8b8b0">*</span><span style="color:#b8c0b0">**</span><span style="color:#c0c0b8">#</span><span style="color:#c0c8b8">#</span><span style="color:#c8c8c0">#</span><span style="color:#c0c0b8">##</span><span style="color:#b8b8b0">*</span><span style="color:#c0c0b8">#</span><span style="color:#b0b8b0">*</span><span style="color:#b8c0b8">*</span><span style="color:#b8b8b8">*</span><span style="color:#b0b8b0">+**+</span><span style="color:#a8b0a8">+++</span><span style="color:#b0b8b0">**</span><span style="color:#a8b0a8">+</span><span style="color:#a8b0b0">+</span><span style="color:#a0a8a8">+</span><span style="color:#a8b0a8">+</span><span style="color:#b8c0b8">#</span><span style="color:#c0c8c0">#</span><span style="color:#b0b8b8">*</span><span style="color:#a8b8b0">*</span><span style="color:#b0b8b0">*</span><span style="color:#a0a098">=</span><span style="color:#c8c8b8">#</span><span style="color:#c8d0c0">##</span><span style="color:#c0c0b0">*</span><span style="color:#c0c0b8">#</span><span style="color:#b8c0b0">*</span><span style="color:#c0c0b8">#</span><span style="color:#b8c0b0">*</span><span style="color:#a8b0a8">+</span><span style="color:#b0b8b0">**</span><span style="color:#a0b0a8">+</span><span style="color:#708080">.</span><span style="color:#d8d8c8">@</span><span style="color:#c0c0b8">##</span><span style="color:#c8c8b8">#</span><span style="color:#c0c0b8">#</span><span style="color:#b8b8b0">*</span><span style="color:#b0b8a8">*</span><span style="color:#d0c8b0">%</span>
-</span></pre></div>
-<div id="below">
-  <p id="hint">Point at the portrait to zoom. Scroll to change the strength.</p>
-  <button id="choose" type="button">Try your own photo</button>
-  <input id="file" type="file" accept="image/*" hidden>
-  <p id="status" role="status"></p>
-</div>
+</pre></div>
+<p id="hint">Point at the portrait to zoom. Scroll to change the strength.</p>
 <script>
   const frame = document.getElementById('frame');
   const art = document.getElementById('art');
-  const picture = document.getElementById('picture');
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const now = { zoom: 1, x: 0, y: 0 };
   const goal = { zoom: 1, x: 0, y: 0 };
@@ -252,8 +241,7 @@
     art.appendChild(probe);
     art.style.lineHeight = (probe.offsetWidth / 100 * 2) + 'px';
     probe.remove();
-    const room = innerHeight - document.getElementById('below').offsetHeight - 30;
-    base = Math.min((innerWidth - 24) / art.offsetWidth, room / art.offsetHeight);
+    base = Math.min((innerWidth - 24) / art.offsetWidth, (innerHeight - 56) / art.offsetHeight);
     frame.style.width = art.offsetWidth * base + 'px';
     frame.style.height = art.offsetHeight * base + 'px';
     Object.assign(goal, { zoom: 1, x: 0, y: 0 });
@@ -318,236 +306,6 @@
   }
   addEventListener('resize', fit);
   fit();
-</script>
-<script>
-// Turns a photo chosen on the page into the same colour ASCII portrait that
-// AsciiPortrait.java draws. Everything runs in the browser: the photo is never
-// uploaded. Uses `picture`, `art` and `fit()` from the page.
-(() => {
-  const COLS = 240;
-  const RAMP = ' .:-=+*#%@';
-  const LIBRARY = 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.5.0';
-  const MODEL = 'https://storage.googleapis.com/mediapipe-models/image_segmenter/'
-    + 'selfie_multiclass_256x256/float32/latest/selfie_multiclass_256x256.tflite';
-
-  const input = document.getElementById('file');
-  const button = document.getElementById('choose');
-  const status = document.getElementById('status');
-  let segmenter = null;
-
-  function say(text) {
-    status.textContent = text;
-    fit();
-  }
-
-  // Lets the browser paint the status text before a long piece of work.
-  const breathe = () => new Promise(done => setTimeout(done, 50));
-
-  /** The photo, upright, on a canvas at most 1600 px on its long side. */
-  async function load(file) {
-    const url = URL.createObjectURL(file);
-    try {
-      const image = new Image();
-      image.src = url;
-      await image.decode();
-      const scale = Math.min(1, 1600 / Math.max(image.naturalWidth, image.naturalHeight));
-      const canvas = document.createElement('canvas');
-      canvas.width = Math.max(1, Math.round(image.naturalWidth * scale));
-      canvas.height = Math.max(1, Math.round(image.naturalHeight * scale));
-      canvas.getContext('2d', { willReadFrequently: true }).drawImage(image, 0, 0, canvas.width, canvas.height);
-      return canvas;
-    } finally {
-      URL.revokeObjectURL(url);
-    }
-  }
-
-  /** How much each pixel belongs to a person (0..1), or null if nobody is found. */
-  async function personMask(canvas) {
-    if (!segmenter) {
-      const vision = await import(LIBRARY + '/vision_bundle.mjs');
-      const files = await vision.FilesetResolver.forVisionTasks(LIBRARY + '/wasm');
-      segmenter = await vision.ImageSegmenter.createFromOptions(files, {
-        baseOptions: { modelAssetPath: MODEL },
-        runningMode: 'IMAGE',
-        outputConfidenceMasks: true,
-        outputCategoryMask: false,
-      });
-    }
-    const result = segmenter.segment(canvas);
-    const background = result.confidenceMasks[0];
-    const w = background.width, h = background.height;
-    const data = background.getAsFloat32Array();
-    const W = canvas.width, H = canvas.height;
-    const mask = new Float32Array(W * H);
-    let found = 0;
-    for (let y = 0; y < H; y++) {
-      const row = Math.floor(y * h / H) * w;
-      for (let x = 0; x < W; x++) {
-        const person = 1 - data[row + Math.floor(x * w / W)];
-        mask[y * W + x] = person;
-        if (person > 0.5) found++;
-      }
-    }
-    result.close();
-    // Under 2% of the picture is noise, not a person: keep the whole photo then.
-    return found > W * H * 0.02 ? mask : null;
-  }
-
-  /** Smallest rectangle holding the person, with a small margin. */
-  function subjectBox(W, H, mask) {
-    const whole = { x: 0, y: 0, w: W, h: H };
-    if (!mask) return whole;
-    let minX = W, minY = H, maxX = -1, maxY = -1;
-    for (let y = 0; y < H; y++) {
-      for (let x = 0; x < W; x++) {
-        if (mask[y * W + x] > 0.5) {
-          if (x < minX) minX = x;
-          if (x > maxX) maxX = x;
-          if (y < minY) minY = y;
-          if (y > maxY) maxY = y;
-        }
-      }
-    }
-    if (maxX < 0) return whole;
-    const pad = Math.floor(W / 50);
-    const x = Math.max(0, minX - pad), y = Math.max(0, minY - pad);
-    return { x, y, w: Math.min(W, maxX + pad) - x, h: Math.min(H, maxY + pad) - y };
-  }
-
-  const clamp = v => Math.max(0, Math.min(1, v));
-
-  function mean(v, alpha, rows, r, c, ry, rx) {
-    let sum = 0, weight = 0;
-    for (let y = Math.max(0, r - ry); y <= Math.min(rows - 1, r + ry); y++) {
-      for (let x = Math.max(0, c - rx); x <= Math.min(COLS - 1, c + rx); x++) {
-        sum += v[y * COLS + x] * alpha[y * COLS + x];
-        weight += alpha[y * COLS + x];
-      }
-    }
-    return weight > 0 ? sum / weight : v[r * COLS + c];
-  }
-
-  /** Averages the photo into character cells, then boosts detail and contrast. */
-  function sample(canvas, mask) {
-    const W = canvas.width;
-    const pixels = canvas.getContext('2d').getImageData(0, 0, W, canvas.height).data;
-    const box = subjectBox(W, canvas.height, mask);
-    const rows = Math.max(1, Math.min(600, Math.round(COLS * 0.5 * box.h / box.w)));
-    const lum = new Float64Array(rows * COLS);
-    const alpha = new Float64Array(rows * COLS);
-    const colour = new Array(rows * COLS).fill([0, 0, 0]);
-
-    for (let r = 0; r < rows; r++) {
-      const y0 = box.y + Math.floor(r * box.h / rows);
-      const y1 = Math.max(y0 + 1, box.y + Math.floor((r + 1) * box.h / rows));
-      for (let c = 0; c < COLS; c++) {
-        const x0 = box.x + Math.floor(c * box.w / COLS);
-        const x1 = Math.max(x0 + 1, box.x + Math.floor((c + 1) * box.w / COLS));
-        let red = 0, green = 0, blue = 0, total = 0;
-        for (let y = y0; y < y1; y++) {
-          for (let x = x0; x < x1; x++) {
-            const a = mask ? mask[y * W + x] : 1;
-            const i = (y * W + x) * 4;
-            red += a * pixels[i];
-            green += a * pixels[i + 1];
-            blue += a * pixels[i + 2];
-            total += a;
-          }
-        }
-        const at = r * COLS + c;
-        alpha[at] = total / ((x1 - x0) * (y1 - y0));
-        if (total > 0) {
-          colour[at] = [red / total, green / total, blue / total];
-          lum[at] = (0.2126 * colour[at][0] + 0.7152 * colour[at][1] + 0.0722 * colour[at][2]) / 255;
-        }
-      }
-    }
-    return { rows, alpha, colour, lum: enhance(lum, alpha, rows) };
-  }
-
-  /** Stretches brightness over the subject, evens out local contrast and sharpens. */
-  function enhance(lum, alpha, rows) {
-    const values = lum.filter((_, i) => alpha[i] > 0.5).sort();
-    if (!values.length) return lum;
-    const low = values[Math.floor(values.length * 0.01)];
-    const high = values[Math.floor(values.length * 0.99)];
-    const span = Math.max(0.05, high - low);
-    const stretched = lum.map(v => clamp((v - low) / span));
-    const wide = Math.max(4, Math.floor(COLS / 16));
-    return stretched.map((v, i) => {
-      const r = Math.floor(i / COLS), c = i % COLS;
-      const local = mean(stretched, alpha, rows, r, c, Math.floor(wide / 2), wide);
-      const near = mean(stretched, alpha, rows, r, c, 1, 1);
-      return clamp(v + 0.25 * (v - local) + 0.45 * (v - near));
-    });
-  }
-
-  /** Brightens dark colours so hair stays visible on black. */
-  function lift([red, green, blue]) {
-    return '#' + [red, green, blue].map(channel => {
-      const bright = Math.round(255 * Math.pow(Math.floor(channel) / 255, 0.72));
-      const v = Math.min(255, 28 + Math.floor(bright * 227 / 255)) & 0xf8;
-      return v.toString(16).padStart(2, '0');
-    }).join('');
-  }
-
-  /** The cells as coloured text. The characters in RAMP need no HTML escaping. */
-  function toHtml(grid) {
-    let html = '';
-    for (let r = 0; r < grid.rows; r++) {
-      let open = null;
-      for (let c = 0; c < COLS; c++) {
-        const at = r * COLS + c;
-        if (grid.alpha[at] < 0.45) {
-          html += ' ';
-          continue;
-        }
-        const density = 0.06 + 0.94 * Math.pow(grid.lum[at], 1.1);
-        const next = lift(grid.colour[at]);
-        if (next !== open) {
-          if (open) html += '</span>';
-          html += '<span style="color:' + next + '">';
-          open = next;
-        }
-        html += RAMP[Math.round(density * (RAMP.length - 1))];
-      }
-      if (open) html += '</span>';
-      html += '\n';
-    }
-    return html;
-  }
-
-  button.addEventListener('click', () => input.click());
-
-  input.addEventListener('change', async () => {
-    const file = input.files[0];
-    input.value = '';  // so the same photo can be chosen again
-    if (!file) return;
-    button.disabled = true;
-    try {
-      say('Opening the photo…');
-      const canvas = await load(file);
-      say(segmenter ? 'Making your portrait…' : 'Making your portrait… the first time takes a little longer.');
-      await breathe();
-      let mask = null, note = '';
-      try {
-        mask = await personMask(canvas);
-        if (!mask) note = 'No person found, so the whole photo is shown.';
-      } catch (error) {
-        console.error(error);
-        note = 'The background could not be removed, so the whole photo is shown.';
-      }
-      picture.innerHTML = toHtml(sample(canvas, mask));
-      say(note);
-    } catch (error) {
-      console.error(error);
-      say('That photo could not be opened. Please try a JPG or PNG.');
-    } finally {
-      button.disabled = false;
-    }
-  });
-})();
-
 </script>
 </body>
 </html>
