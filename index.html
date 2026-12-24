@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ASCII Portrait</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="claude:search" content="A colour ASCII art portrait made of text characters on a black background, with a love message in large letters above it. Point at it, or touch and hold on a phone, to zoom in and move around.">
+<meta name="claude:search" content="A colour ASCII art portrait made of text characters on a black background, with a love message in large letters above it and a button that plays a song. Point at it, or touch and hold on a phone, to zoom in and move around.">
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #000; }
   html { -webkit-text-size-adjust: none; text-size-adjust: none; }
@@ -15,6 +15,12 @@
   #art { position: absolute; top: 0; left: 0; margin: 0; transform-origin: 0 0;
          font: bold 10px/12px Menlo, Consolas, monospace; color: #ddd; }
   #hint { margin: 0; color: #777; font: 12px system-ui, sans-serif; }
+  #below { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  #play { font: 600 15px system-ui, sans-serif; color: #000; background: #ff7fa0; border: 0;
+          border-radius: 999px; padding: 10px 22px; cursor: pointer; }
+  /* YouTube requires a visible player at least 200 px tall. */
+  #player iframe { display: block; border: 0; border-radius: 10px;
+                   width: min(356px, calc(100vw - 24px)); height: 200px; }
 </style>
 </head>
 <body>
@@ -224,7 +230,11 @@
                                   <span style="color:#989088">=</span><span style="color:#909088">====</span><span style="color:#909890">=</span><span style="color:#989890">=</span><span style="color:#98a098">=+</span><span style="color:#909090">=</span><span style="color:#989898">=</span><span style="color:#909890">==</span><span style="color:#889090">-</span><span style="color:#909090">=</span><span style="color:#909890">=</span><span style="color:#808888">-</span><span style="color:#889090">-</span><span style="color:#909090">=</span><span style="color:#909898">====</span><span style="color:#98a098">++</span><span style="color:#a0a0a0">+</span><span style="color:#909890">=</span><span style="color:#98a0a0">+</span><span style="color:#98a098">+</span><span style="color:#888888">-</span><span style="color:#707070">::</span><span style="color:#888880">=</span><span style="color:#909890">+</span><span style="color:#687068">:</span><span style="color:#787870">:</span><span style="color:#787878">:</span><span style="color:#889088">=</span><span style="color:#808888">-</span><span style="color:#889090">=</span><span style="color:#909898">=</span><span style="color:#989898">==</span><span style="color:#a0a0a0">++</span><span style="color:#a0a8a8">+</span><span style="color:#a8a8a8">+</span><span style="color:#a0a8a0">++</span><span style="color:#a8b0a8">**</span><span style="color:#b8b8b8">#</span><span style="color:#a8a8a8">+</span><span style="color:#b0b0a8">*</span><span style="color:#a0a8a0">+</span><span style="color:#b8b8b0">****</span><span style="color:#a8b0a0">+</span><span style="color:#b0b8a8">*</span><span style="color:#b8b8b0">*</span><span style="color:#b8c0b8">#</span><span style="color:#b0b8a8">*</span><span style="color:#b0b8b0">*</span><span style="color:#b0b8a8">*</span><span style="color:#b8b8b0">**</span><span style="color:#b8c0b8">##*</span><span style="color:#b8b8b0">*</span><span style="color:#b0b8b0">*</span><span style="color:#b8b8b0">**</span><span style="color:#a8b0a8">+</span><span style="color:#b0b0a8">+</span><span style="color:#b0b8a8">+</span><span style="color:#b8c0b8">*</span><span style="color:#b8c0b0">*</span><span style="color:#c0c8b8">#</span><span style="color:#b8c0b8">*</span><span style="color:#b8b8b0">**</span><span style="color:#b8c0b8">**</span><span style="color:#c0c8c0">##</span><span style="color:#c0c0b8">#</span><span style="color:#b0b8b0">*</span><span style="color:#b8c0b8">*</span><span style="color:#a8b0a8">+</span><span style="color:#b0b8b0">*</span><span style="color:#c0c8c0">#</span><span style="color:#b0b8b8">*</span><span style="color:#b0b8b0">*</span><span style="color:#a0a8a8">+</span><span style="color:#a8b0a8">+</span><span style="color:#a0a8a8">+</span><span style="color:#b0b8b8">*</span><span style="color:#b8c0b8">*</span><span style="color:#a8b8b0">*</span><span style="color:#b0b8b0">**</span><span style="color:#b0a8a0">+</span><span style="color:#d8d8c8">@</span><span style="color:#c8c8c0">#</span><span style="color:#c8d0c0">#</span><span style="color:#c8c8b8">#</span><span style="color:#c0c8b8">##</span><span style="color:#b8c0b0">**</span><span style="color:#b8c0b8">*</span><span style="color:#a8b0a8">+</span><span style="color:#a8b8b0">*</span><span style="color:#a0a8a8">+</span><span style="color:#909890">-</span><span style="color:#c8c8c0">%</span><span style="color:#a8b0a8">+</span><span style="color:#b8c0b8">#</span><span style="color:#b0b0a8">+</span><span style="color:#b8c0b0">*</span><span style="color:#b0b0a8">+</span><span style="color:#a0a898">=</span>
                                   <span style="color:#989890">=</span><span style="color:#a0a098">+</span><span style="color:#989890">==</span><span style="color:#889088">=</span><span style="color:#909090">==</span><span style="color:#889088">-</span><span style="color:#909898">=</span><span style="color:#909090">==</span><span style="color:#98a0a0">+</span><span style="color:#909898">=</span><span style="color:#98a0a0">+</span><span style="color:#a0a8a8">+</span><span style="color:#889090">=</span><span style="color:#909898">==</span><span style="color:#98a0a0">+</span><span style="color:#909890">=</span><span style="color:#98a0a0">+++</span><span style="color:#909898">=</span><span style="color:#98a0a0">+</span><span style="color:#a0a8a8">*</span><span style="color:#a0a8a0">+</span><span style="color:#a0a0a0">+</span><span style="color:#a0a8a0">++*</span><span style="color:#989890">+</span><span style="color:#808880">-</span><span style="color:#707070">:</span><span style="color:#808080">-</span><span style="color:#788078">---</span><span style="color:#808880">-</span><span style="color:#808080">-</span><span style="color:#889090">=</span><span style="color:#a0a8a8">+</span><span style="color:#a8b0b0">*</span><span style="color:#a8b0a8">*</span><span style="color:#b0b0b0">*</span><span style="color:#b0b8b0">**</span><span style="color:#b8b8b8">#</span><span style="color:#b0b0a8">*</span><span style="color:#b8b8b8">#</span><span style="color:#c0c0b8">#</span><span style="color:#b8c0b8">#</span><span style="color:#b0b8b0">**</span><span style="color:#b8c0b8">#</span><span style="color:#c0c0b8">#</span><span style="color:#b8c0b8">#</span><span style="color:#b8c0b0">*</span><span style="color:#b8b8b0">**</span><span style="color:#b8c0b0">*</span><span style="color:#b8c0b8">*</span><span style="color:#b8c0b0">*</span><span style="color:#c0c0b8">###</span><span style="color:#b8c0b0">*</span><span style="color:#c0c0b8">###</span><span style="color:#c0c8b8">#</span><span style="color:#b8c0b0">**</span><span style="color:#b8b8b0">*</span><span style="color:#b8c0b0">**</span><span style="color:#c0c0b8">#</span><span style="color:#c0c8b8">#</span><span style="color:#c8c8c0">#</span><span style="color:#c0c0b8">##</span><span style="color:#b8b8b0">*</span><span style="color:#c0c0b8">#</span><span style="color:#b0b8b0">*</span><span style="color:#b8c0b8">*</span><span style="color:#b8b8b8">*</span><span style="color:#b0b8b0">+**+</span><span style="color:#a8b0a8">+++</span><span style="color:#b0b8b0">**</span><span style="color:#a8b0a8">+</span><span style="color:#a8b0b0">+</span><span style="color:#a0a8a8">+</span><span style="color:#a8b0a8">+</span><span style="color:#b8c0b8">#</span><span style="color:#c0c8c0">#</span><span style="color:#b0b8b8">*</span><span style="color:#a8b8b0">*</span><span style="color:#b0b8b0">*</span><span style="color:#a0a098">=</span><span style="color:#c8c8b8">#</span><span style="color:#c8d0c0">##</span><span style="color:#c0c0b0">*</span><span style="color:#c0c0b8">#</span><span style="color:#b8c0b0">*</span><span style="color:#c0c0b8">#</span><span style="color:#b8c0b0">*</span><span style="color:#a8b0a8">+</span><span style="color:#b0b8b0">**</span><span style="color:#a0b0a8">+</span><span style="color:#708080">.</span><span style="color:#d8d8c8">@</span><span style="color:#c0c0b8">##</span><span style="color:#c8c8b8">#</span><span style="color:#c0c0b8">#</span><span style="color:#b8b8b0">*</span><span style="color:#b0b8a8">*</span><span style="color:#d0c8b0">%</span>
 </pre></div>
-<p id="hint">Point at the portrait to zoom. Scroll to change the strength.</p>
+<div id="below">
+  <p id="hint">Point at the portrait to zoom. Scroll to change the strength.</p>
+  <button id="play" type="button">&#9835; Play our song</button>
+  <div id="player"></div>
+</div>
 <script>
   const frame = document.getElementById('frame');
   const art = document.getElementById('art');
@@ -241,7 +251,8 @@
     art.appendChild(probe);
     art.style.lineHeight = (probe.offsetWidth / 100 * 2) + 'px';
     probe.remove();
-    base = Math.min((innerWidth - 24) / art.offsetWidth, (innerHeight - 56) / art.offsetHeight);
+    const room = innerHeight - document.getElementById('below').offsetHeight - 30;
+    base = Math.min((innerWidth - 24) / art.offsetWidth, room / art.offsetHeight);
     frame.style.width = art.offsetWidth * base + 'px';
     frame.style.height = art.offsetHeight * base + 'px';
     Object.assign(goal, { zoom: 1, x: 0, y: 0 });
@@ -304,6 +315,17 @@
     document.getElementById('hint').textContent = 'Touch and drag to zoom. Lift to go back.';
     strength = 4.5;
   }
+  // Nothing is loaded from YouTube until the button is pressed.
+  document.getElementById('play').addEventListener('click', event => {
+    const video = document.createElement('iframe');
+    video.src = 'https://www.youtube-nocookie.com/embed/7lfFZs50JHM?autoplay=1&playsinline=1&rel=0';
+    video.title = 'Kinna Sona';
+    video.allow = 'autoplay; encrypted-media; picture-in-picture';
+    video.referrerPolicy = 'strict-origin-when-cross-origin';
+    document.getElementById('player').appendChild(video);
+    event.currentTarget.remove();
+    fit();
+  });
   addEventListener('resize', fit);
   fit();
 </script>
